@@ -1,0 +1,4 @@
+data/
+mailboxes.json.gz
+.venv/
+__pycache__/
