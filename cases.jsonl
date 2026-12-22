@@ -1,0 +1,15 @@
+{"case_id": "exact-01", "category": "exact", "query": "JP 0914", "expected_ids": ["0001"], "top_k": 5, "note": "bond number in forwarded text"}
+{"case_id": "exact-02", "category": "exact", "query": "w1021382", "expected_ids": ["0100", "0220"], "top_k": 5, "note": "order number"}
+{"case_id": "exact-03", "category": "exact", "query": "park n ride", "expected_ids": ["0024", "0040", "0737"], "top_k": 5, "note": "phrase; 0040 has an apostrophe"}
+{"case_id": "field-01", "category": "field", "query": "exhibit 28 from mday", "expected_ids": ["0330"], "top_k": 1, "note": "sender must outrank 0006, which has a near-identical subject"}
+{"case_id": "field-02", "category": "field", "query": "subject topock", "expected_ids": ["0040", "0993"], "top_k": 5, "note": "only subjects containing Topock"}
+{"case_id": "field-03", "category": "field", "query": "email from chenee franklin", "expected_ids": ["0035"], "top_k": 5, "note": "sender lookup"}
+{"case_id": "paraphrase-01", "category": "paraphrase", "query": "friend now living in the French capital", "expected_ids": ["0110"], "top_k": 5, "note": "moved to Paris"}
+{"case_id": "paraphrase-02", "category": "paraphrase", "query": "who was redoing the washroom walls", "expected_ids": ["0395"], "top_k": 5, "note": "bathroom painting"}
+{"case_id": "paraphrase-03", "category": "paraphrase", "query": "set up my notebook to get online while away", "expected_ids": ["0435"], "top_k": 5, "note": "laptop dial-up service"}
+{"case_id": "no_match-01", "category": "no_match", "query": "bitcoin investment advice", "expected_ids": [], "top_k": 5, "note": "topic absent"}
+{"case_id": "no_match-02", "category": "no_match", "query": "passport renewal appointment", "expected_ids": [], "top_k": 5, "note": "'renewal' occurs elsewhere"}
+{"case_id": "no_match-03", "category": "no_match", "query": "wedding cake tasting", "expected_ids": [], "top_k": 5, "note": "'wedding' occurs elsewhere"}
+{"case_id": "robustness-01", "category": "robustness", "query": "shiping confirmaton macys", "expected_ids": ["0100"], "top_k": 5, "note": "two typos"}
+{"case_id": "robustness-02", "category": "robustness", "query": "ANDRAGOGY", "expected_ids": ["0365"], "top_k": 5, "note": "capitals"}
+{"case_id": "robustness-03", "category": "robustness", "query": "", "expected_ids": [], "top_k": 5, "note": "empty query"}
