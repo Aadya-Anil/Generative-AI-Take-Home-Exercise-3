@@ -2,3 +2,5 @@ data/
 mailboxes.json.gz
 .venv/
 __pycache__/
+models/
+.shallowmail/
