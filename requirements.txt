@@ -1,3 +1,6 @@
 numpy
 onnxruntime
 tokenizers>=0.20,<1
+models/
+.shallowmail/
+__pycache__/
